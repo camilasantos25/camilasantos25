@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/camila-santos-90959a379/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:camiladasilvasantos005@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=camiladasilvasantos005@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-F9A8D4?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
 </p>
@@ -56,7 +56,7 @@ Busco consolidar minha formação técnica por meio de projetos práticos, explo
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| 🤖 [API de Atendimento Inteligente](https://github.com/camilasantos25/api-atendimento-inteligente) | API de atendimento com IA - em desenvolvimento | Python, FastAPI, LLMs, RAG |
+| 🤖 [API de Atendimento Inteligente](https://github.com/camilasantos25/API_Atendimento_Inteligente) | API de atendimento com IA - em desenvolvimento | Python, FastAPI, LLMs, RAG |
 | 📋 [Taskly](https://github.com/camilasantos25/TASKLY_gerenciador_de_tarefas) | API REST para gerenciamento de tarefas | Node.js, TypeScript, Prisma, PostgreSQL |
 | 📊 [Sistema de Atendimento e Análise](https://github.com/camilasantos25/Sistema_de_Atendimento_e_Analise) | Arquitetura em camadas, estruturas de dados e testes unitários | Python, Unittest |
 | 📦 [Sistema de Estoque e Vendas](https://github.com/camilasantos25/Sistema_de_Estoque_e_Vendas) | Gerenciamento de estoque, algoritmos de busca e análise de complexidade | Python, CSV |
