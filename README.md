@@ -56,7 +56,6 @@ Busco consolidar minha formação técnica por meio de projetos práticos, explo
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| 🤖 [API de Atendimento Inteligente](https://github.com/camilasantos25/API_Atendimento_Inteligente) | API de atendimento com IA - em desenvolvimento | Python, FastAPI, LLMs, RAG |
 | 📋 [Taskly](https://github.com/camilasantos25/TASKLY_gerenciador_de_tarefas) | API REST para gerenciamento de tarefas | Node.js, TypeScript, Prisma, PostgreSQL |
 | 📊 [Sistema de Atendimento e Análise](https://github.com/camilasantos25/Sistema_de_Atendimento_e_Analise) | Arquitetura em camadas, estruturas de dados e testes unitários | Python, Unittest |
 | 📦 [Sistema de Estoque e Vendas](https://github.com/camilasantos25/Sistema_de_Estoque_e_Vendas) | Gerenciamento de estoque, algoritmos de busca e análise de complexidade | Python, CSV |
