@@ -62,14 +62,6 @@ Busco consolidar minha formação técnica por meio de projetos práticos, explo
 | 🌷 [Florium](https://github.com/camilasantos25/Florium) | Enciclopédia botânica digital e interativa | React, JavaScript, CSS |
 | 🍰 [Maison Cake](https://github.com/camilasantos25/Maison-Cake) | Landing page responsiva com tema escuro | React, Tailwind CSS |
 
-## Atualmente estudando
-
-- Desenvolvimento Backend com Java e Spring Boot
-- Inteligência Artificial Generativa e sistemas RAG
-- Arquitetura de software e padrões de projeto
-- Integração de sistemas e automação
-- Algoritmos e eficiência computacional
-
 ---
 
 <p align="center">
